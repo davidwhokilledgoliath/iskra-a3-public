@@ -1,0 +1,3 @@
+# Preserve existing PHP/SQL bytes; do not renormalise Claudia's CRLF history.
+*.php -text whitespace=cr-at-eol
+*.sql -text whitespace=cr-at-eol

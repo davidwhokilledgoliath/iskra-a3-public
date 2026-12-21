@@ -1,0 +1,17 @@
+{
+  "name": "iskra-nutriflow-integration-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx verify.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite-socket": "0.3.4",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "tsx": "4.23.16",
+    "undici": "7.30.5",
+    "yaml": "2.9.1"
+  }
+}

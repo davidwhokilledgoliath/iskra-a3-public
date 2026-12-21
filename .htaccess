@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:config|data|docs|tests|integration|\.git)(?:/|$) - [F,L,NC]
+<FilesMatch "(?i)\.(sql|env|key|pem|log)$">
+Require all denied
+</FilesMatch>

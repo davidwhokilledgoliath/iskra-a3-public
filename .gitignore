@@ -1,0 +1,11 @@
+# Local configuration and test/build artifacts only
+.env
+.env.*
+!.env.example
+.dev.vars
+node_modules/
+vendor/
+.runtime/
+output/
+*.key
+*.pem
